@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "供配电工程招投标商机雷达 【精选】"
+display_name_en: "Power Distribution Engineering Procurement Radar Curated"
+short_description: "精选供电接入、配电房建设、增容改造及安装调试工程商机"
+description: "查询供配电工程招采线索，按明确工程和采购活动证据精选供电接入、配电房、变压器及高低压成套设备、线路电缆、增容迁改、安装调试和试验验收机会，并区分弱电智能化、纯发电输电、照明单项及孤立设备采购；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $power-distribution-engineering-procurement-radar-curated 查询精选供配电工程商机，并保留电压等级、容量、产权分界、设备线路、安装调试、试验验收和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天供配电工程招投标商机，先看第1页。"
+  - "查广东配电房新建、外电接入、高低压设备安装和增容改造项目。"
+  - "分析近6个月供配电工程中标线索，区分设备、线路、安装、调试和验收金额。"
+examples_en:
+  - "Find nationwide power distribution engineering tenders from the past 30 days, starting with page one."
+  - "Find substation room, utility access, switchgear installation and capacity-upgrade projects in Guangdong."
+  - "Analyze six months of distribution engineering awards and separate equipment, cable, installation, testing and acceptance amounts."
+interface:
+  display_name: "供配电工程招投标商机雷达 【精选】"
+  short_description: "精选供电接入、配电房建设、增容改造及安装调试工程商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $power-distribution-engineering-procurement-radar-curated 查询精选供配电工程商机。"
